@@ -1,6 +1,6 @@
-# P.U.L.S.E.
+# P.H.O.T.O.N.
 
-Website and privacy policy for P.U.L.S.E. (Personal Utility, Logic & Storage Environment), a retro terminal home screen for Android.
+Website and privacy policy for P.H.O.T.O.N. (Personal Handheld Operations Terminal & Organiser Node), a retro-futuristic home screen for Android.
 
-- Website: https://ayselapps.github.io/pulse/
-- Privacy policy: https://ayselapps.github.io/pulse/privacy/
+Website: https://ayselapps.github.io/pulse/
+Privacy policy: https://ayselapps.github.io/pulse/privacy/
